@@ -1,11 +1,9 @@
 <p align="center">
-  <a href="https://github.com/docktwin356/DockTwin"><img src="https://raw.githubusercontent.com/docktwin356/DockTwin/main/assets/logo-256.png" width="96" alt="DockTwin"></a>
+  <a href="https://docktwin356.github.io/DockTwin/"><img src="https://raw.githubusercontent.com/docktwin356/DockTwin/main/docs/img/social-preview.png" width="100%" alt="DockTwin · Your Mac’s Dock on both screens."></a>
 </p>
 
-<h2 align="center">DockTwin: your Mac's Dock on your second screen</h2>
-
 <p align="center">
-  Free, open-source macOS app. Same apps, same Liquid Glass, works on touch monitors.<br>
+  Open apps on your external monitor while the Dock stays on your MacBook.<br>
   <a href="https://github.com/docktwin356/DockTwin"><b>GitHub</b></a> ·
   <a href="https://docktwin356.github.io/DockTwin/"><b>Website</b></a> ·
   <a href="https://github.com/docktwin356/DockTwin/releases/latest/download/DockTwin.zip"><b>Download</b></a> ·
@@ -16,4 +14,4 @@
   <a href="https://github.com/docktwin356/DockTwin"><img src="https://raw.githubusercontent.com/docktwin356/DockTwin/main/assets/demo-before-after.gif" width="260" alt="DockTwin before and after"></a>
 </p>
 
-🇩🇪 DockTwin zeigt dein Mac-Dock auch auf dem zweiten Bildschirm. Kostenlos und Open Source.
+[DockTwin auf Deutsch](https://docktwin356.github.io/DockTwin/de/)
