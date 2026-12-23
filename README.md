@@ -1,19 +1,23 @@
+<a href="https://docktwin356.github.io/DockTwin/#trailer">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/docktwin356/DockTwin/main/docs/img/trailer.webp">
+    <img src="https://raw.githubusercontent.com/docktwin356/DockTwin/main/assets/trailer.webp" width="100%" alt="Only the MacBook has a Dock. It lifts off and splits in two. One copy lands on the external monitor, and in the end every display shows the same Dock.">
+  </picture>
+</a>
+
+<h1 align="center">Dock Twin 356</h1>
+
+<p align="center">A second Dock for your Mac. Open apps on your external monitor while the original stays on your MacBook.</p>
+
 <p align="center">
-  <a href="https://docktwin356.github.io/DockTwin/"><img src="https://raw.githubusercontent.com/docktwin356/DockTwin/main/docs/img/social-preview.png" width="100%" alt="Dock Twin 356. Your Mac’s Dock on every display. A MacBook and an external monitor showing the same Dock."></a>
+  <a href="https://github.com/docktwin356/DockTwin/releases/latest/download/DockTwin.zip"><img src="https://raw.githubusercontent.com/docktwin356/DockTwin/main/assets/download.svg" height="48" alt="Download for free"></a>
 </p>
 
-<h1 align="center">Dock Twin 356: a second Dock for your Mac</h1>
-
 <p align="center">
-  Open apps on your external monitor while the Dock stays on your MacBook.<br>
-  <a href="https://github.com/docktwin356/DockTwin"><b>GitHub</b></a> ·
-  <a href="https://docktwin356.github.io/DockTwin/"><b>Website</b></a> ·
-  <a href="https://github.com/docktwin356/DockTwin/releases/latest/download/DockTwin.zip"><b>Download</b></a> ·
-  <a href="https://www.instagram.com/dock_twin_356/"><b>Instagram</b></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/docktwin356/DockTwin"><img src="https://raw.githubusercontent.com/docktwin356/DockTwin/main/assets/docktwin-recording.webp" width="720" alt="Recording of DockTwin: the pointer opens Notes, moves along the Dock and quits Notes from the menu"></a>
+  <a href="https://github.com/docktwin356/DockTwin">GitHub</a> ·
+  <a href="https://docktwin356.github.io/DockTwin/">Website</a> ·
+  <a href="https://docktwin356.github.io/DockTwin/#trailer">Trailer</a> ·
+  <a href="https://www.instagram.com/dock_twin_356/">Instagram</a>
 </p>
 
 <p align="center">
